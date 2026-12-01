@@ -551,8 +551,8 @@ async function main() {
                 url: row.querySelector(".media-history-row-title a")?.getAttribute("href"),
               }));
               const expectedLatestTitle = name === "history-ko"
-                ? "4체액설로만 알았는데 해부 덕후였다? 황제의 주치의 갈레노스의 진짜 모습"
-                : "Known for the Four Humors, Obsessed with Dissection? Meet the Real Galen, Physician to the Emperor";
+                ? "2000년 전, 의학의 상식을 뒤집은 충격적인 실험"
+                : "A Shocking Experiment That Overturned Medical Knowledge 2,000 Years Ago";
               console.log(`HISTORY_LATEST_EPISODE ${name} ${JSON.stringify(latest)}`);
               if (
                 latest.date !== "2026-11-19" ||

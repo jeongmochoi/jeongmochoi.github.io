@@ -260,8 +260,8 @@ expected_history_titles = (
      "Could You Be Convinced by Geocentrism? Aristotle's Philosophy That Explained Everything"),
     ("천재 과학자들이 쏟아져 나온 고대 도시에는 특별한 비밀이 있었다",
      "The Ancient City That Produced So Many Brilliant Scientists Had a Special Secret"),
-    ("4체액설로만 알았는데 해부 덕후였다? 황제의 주치의 갈레노스의 진짜 모습",
-     "Known for the Four Humors, Obsessed with Dissection? Meet the Real Galen, Physician to the Emperor"),
+    ("2000년 전, 의학의 상식을 뒤집은 충격적인 실험",
+     "A Shocking Experiment That Overturned Medical Knowledge 2,000 Years Ago"),
 )
 for original_title, translated_title in expected_history_titles:
     fail_unless(original_title in korean_history,
