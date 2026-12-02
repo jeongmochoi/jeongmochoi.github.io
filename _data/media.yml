@@ -154,36 +154,36 @@ youtube_groups:
     items:
       - id: nobel-chemistry-2024-part-1
         date: "2024-10-21"
-        title_ko: "2024 노벨 화학상 해설 1부"
-        title_en: "2024 Nobel Prize in Chemistry, Part 1"
+        title_ko: "2024 노벨 화학상 해설 1부! 우리는 왜 단백질의 구조를 찾으려고 하는가?! 과연 단백질이 접히는 원리는?"
+        title_en: "2024 Nobel Prize in Chemistry Explained, Part 1! Why Do We Seek Protein Structures? How Do Proteins Fold?"
         youtube_id: "tq9BirqS12c"
         url: "https://www.youtube.com/watch?v=tq9BirqS12c"
 
       - id: nobel-chemistry-2024-part-2
-        date: "2024-10-21"
-        title_ko: "2024 노벨 화학상 해설 2부"
-        title_en: "2024 Nobel Prize in Chemistry, Part 2"
+        date: "2024-10-22"
+        title_ko: "2024 노벨 화학상 해설 2부! AI와 딥러닝으로 단백질 구조를 어떻게 예측해내나? 로제타와 알파폴드의 놀라운 능력은?!"
+        title_en: "2024 Nobel Prize in Chemistry Explained, Part 2! How Do AI and Deep Learning Predict Protein Structures? The Remarkable Capabilities of Rosetta and AlphaFold!"
         youtube_id: "hPnVfGZk86U"
         url: "https://www.youtube.com/watch?v=hPnVfGZk86U"
 
       - id: cof-999-background
         date: "2024-11-10"
-        title_ko: "COF-999의 탄생 배경"
-        title_en: "COF-999: A Material for Carbon Dioxide Capture"
+        title_ko: "이산화 탄소를 제거하는 마법의 물질 COF-999가 발명되었다?! 이산화 탄소는 왜 온난화 현상을 일으킬까? COF-999의 탄생 배경은?!"
+        title_en: "A Magical Material That Removes Carbon Dioxide: COF-999 Has Been Invented?! Why Does Carbon Dioxide Cause Global Warming? The Story Behind COF-999!"
         youtube_id: "S0iTk9liUKQ"
         url: "https://www.youtube.com/watch?v=S0iTk9liUKQ"
 
       - id: cof-999-mechanism
         date: "2024-11-11"
-        title_ko: "COF-999의 능력과 원리"
-        title_en: "How COF-999 Captures Carbon Dioxide"
+        title_ko: "이산화 탄소를 마법같이 흡착하는 COF-999! 이산화 탄소의 흡착 능력과 제거하는 원리는 무엇일까?! 과연 상용화는 가능할까?!"
+        title_en: "COF-999 Magically Adsorbs Carbon Dioxide! How Does It Capture and Remove Carbon Dioxide?! Could It Be Commercialized?!"
         youtube_id: "AwHJryy_0vo"
         url: "https://www.youtube.com/watch?v=AwHJryy_0vo"
 
       - id: nobel-chemistry-2025-mof-cof
         date: "2025-10-10"
-        title_ko: "2025 노벨 화학상 특집: COF-999"
-        title_en: "2025 Nobel Prize in Chemistry: COF-999"
+        title_ko: "[노벨상 특집 합본] 2025 노벨화학상을 수상한 MOF,COF란 무엇인가? COF-999는 이산화탄소를 흡착해 기후위기에서 우리를 구할 수 있을까?"
+        title_en: "[Nobel Prize Special Compilation] What Are MOFs and COFs, Which Won the 2025 Nobel Prize in Chemistry? Can COF-999 Capture Carbon Dioxide and Save Us from the Climate Crisis?"
         youtube_id: "1g6xOq3Hf2M"
         url: "https://www.youtube.com/watch?v=1g6xOq3Hf2M"
 
@@ -192,23 +192,23 @@ youtube_groups:
     title_en: "BODA"
     items:
       - id: boda-science-216
-        date: "2026-08-28"
-        title_ko: "초고층 건물은 얼마나 높아질 수 있을까? (216회)"
-        title_en: "How Tall Can Skyscrapers Get? (Ep. 216)"
+        date: "2026-08-29"
+        title_ko: "이론상 건축이 불가능한 초고층 빌딩의 높이는 얼마나 될까? | 과학을 보다 EP.216"
+        title_en: "How Tall Would a Skyscraper Have to Be for Construction to Become Theoretically Impossible? | Science with BODA EP.216"
         youtube_id: "AOaoELveR8s"
         url: "https://www.youtube.com/watch?v=AOaoELveR8s"
 
       - id: boda-science-217
-        date: "2026-09-04"
-        title_ko: "파도치는 바다에 교각을 세우는 방법 (217회)"
-        title_en: "Building Bridge Piers in Deep Water (Ep. 217)"
+        date: "2026-09-05"
+        title_ko: "쉴 새 없이 파도치는 깊은 바다에 기둥을 세우는 방법 | 과학을 보다 EP.217"
+        title_en: "How to Build Pillars in Deep Seas with Relentless Waves | Science with BODA EP.217"
         youtube_id: "M7bTESbZi_U"
         url: "https://www.youtube.com/watch?v=M7bTESbZi_U"
 
       - id: boda-science-220
         date: "2026-09-21"
-        title_ko: "움직이는 차 안에서 벌어지는 기묘한 현상 (220회)"
-        title_en: "Puzzling Physics in a Moving Car (Ep. 220)"
+        title_ko: "우리 눈앞에서 중력을 거스르는 기묘한 현상들 (달리는 차에서...) | 과학을 보다 EP.220"
+        title_en: "Bizarre Phenomena That Defy Gravity Before Our Eyes (In a Moving Car...) | Science with BODA EP.220"
         youtube_id: "eg4plhiTFZU"
         url: "https://www.youtube.com/watch?v=eg4plhiTFZU"
 
@@ -225,15 +225,15 @@ youtube_groups:
     items:
       - id: sciencefriends-gold-rarity
         date: "2026-10-29"
-        title_ko: "금은 정말 우리가 생각하는 만큼 희귀할까? (시즌 2, 9화)"
-        title_en: "Is Gold Really as Rare as We Think? (Season 2, Ep. 9)"
+        title_ko: "금은 정말 우리가 생각하는 만큼 희귀할까? | 오늘과학 S2 ep.9"
+        title_en: "Is Gold Really as Rare as We Think? | Today's Science S2 ep.9"
         youtube_id: "LrOIUwUxQfU"
         url: "https://www.youtube.com/watch?v=LrOIUwUxQfU"
 
       - id: sciencefriends-poisonous-plants
         date: "2026-11-03"
-        title_ko: "외국에서는 금지된 독초를 한국인은 왜 즐겨 먹을까? (시즌 2, 10화)"
-        title_en: "Why Koreans Eat Plants Considered Poisonous Abroad (Season 2, Ep. 10)"
+        title_ko: "외국에서 금지된 독초를 한국인은 즐겨 먹는 이유 | 오늘과학 S2 ep.10"
+        title_en: "Why Koreans Enjoy Eating Poisonous Plants Banned Abroad | Today's Science S2 ep.10"
         youtube_id: "4B9ke8WJ2s0"
         url: "https://www.youtube.com/watch?v=4B9ke8WJ2s0"
 
@@ -243,8 +243,8 @@ youtube_groups:
     items:
       - id: igwahak-co2-capture-global-warming
         date: "2026-11-17"
-        title_ko: "CO₂만 '색출'하는 획기적인 기술.. 궁극의 '필살기'로 온난화를 한 방에 '역전' 시킬 수 있을까?"
-        title_en: "A Breakthrough Technology That Singles Out CO₂... Could the Ultimate 'Secret Weapon' Reverse Global Warming in One Stroke?"
+        title_ko: "CO₂만 '색출'하는 획기적인 기술! 지구온난화를 한 방에 '역전' 시킬 수 있을까?"
+        title_en: "A Breakthrough Technology That Singles Out CO₂! Could It Reverse Global Warming in One Stroke?"
         youtube_id: "qB2rp8cV6iw"
         url: "https://www.youtube.com/watch?v=qB2rp8cV6iw"
 
@@ -254,15 +254,15 @@ youtube_groups:
     items:
       - id: zero-energy-cof-999-1
         date: "2025-04-01"
-        title_ko: "이산화탄소를 흡착하는 COF-999"
-        title_en: "COF-999 and Carbon Dioxide Capture"
+        title_ko: "대기의 이산화탄소를 흡수하는 마법(?)의 가루 'COF-999'"
+        title_en: "The Magical(?) Powder 'COF-999' That Absorbs Carbon Dioxide from the Atmosphere"
         youtube_id: "Ryubz9AwsHc"
         url: "https://www.youtube.com/watch?v=Ryubz9AwsHc"
 
       - id: zero-energy-cof-999-2
         date: "2025-04-08"
-        title_ko: "COF-999로 이산화탄소를 제거하려면?"
-        title_en: "What Would It Take to Remove Carbon Dioxide with COF-999?"
+        title_ko: "COF-999 200g이 이산화탄소 20kg을 없애려면 반드시 '이 과정'이 필요하다?"
+        title_en: "Does 200 g of COF-999 Need 'This Process' to Remove 20 kg of Carbon Dioxide?"
         youtube_id: "2c0y2yyhF8c"
         url: "https://www.youtube.com/watch?v=2c0y2yyhF8c"
 
