@@ -114,7 +114,7 @@ description: "최정모의 저서 알케미아: 현자의 돌에서 주기율표
 - [고관수, 「화학자는 현대의 연금술사」, 브런치](https://brunch.co.kr/@kwansooko/1497)
 - [김영의 사서, 광진구립도서관 이달의 추천도서 서평](https://www.gwangjinlib.seoul.kr/gunja/recommendBookDetail.do?bookIdx=5751&recommendTypeCd=general)
 - [다니엘, 네이버 블로그 리뷰](https://blog.naver.com/genetic2002/224132877370)
-- [김소이, 2026 올해의 과학도서 독후감 대회 대상 수상작, 크로스로드](https://crossroads.apctp.org/cop/bbs/000000000021/selectArticleDetail.do?nttId=4410)
-- [안수빈, 2026 올해의 과학도서 독후감 대회 우수상 수상작, 크로스로드](https://crossroads.apctp.org/cop/bbs/000000000021/selectArticleDetail.do?nttId=4405)
+- [김소이, 「2026 올해의 과학도서 독후감 대회」 대상 수상작, 크로스로드](https://crossroads.apctp.org/cop/bbs/000000000021/selectArticleDetail.do?nttId=4410)
+- [안수빈, 「2026 올해의 과학도서 독후감 대회」 우수상 수상작, 크로스로드](https://crossroads.apctp.org/cop/bbs/000000000021/selectArticleDetail.do?nttId=4405)
 
 </div>
