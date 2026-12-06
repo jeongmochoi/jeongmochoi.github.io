@@ -537,7 +537,7 @@ async function main() {
 
               const archiveRows = page.locator(".media-history-row");
               const titles = await archiveRows.locator(".media-history-row-title").allTextContents();
-              const expectedEpisodeCount = 7;
+              const expectedEpisodeCount = 8;
               if (
                 (await archiveRows.count()) !== expectedEpisodeCount ||
                 titles.length !== expectedEpisodeCount ||
@@ -551,13 +551,13 @@ async function main() {
                 url: row.querySelector(".media-history-row-title a")?.getAttribute("href"),
               }));
               const expectedLatestTitle = name === "history-ko"
-                ? "2000년 전, 의학의 상식을 뒤집은 충격적인 실험"
-                : "A Shocking Experiment That Overturned Medical Knowledge 2,000 Years Ago";
+                ? "연금술의 시작은 언제 누구 부터 였을까?"
+                : "When and with Whom Did Alchemy Begin?";
               console.log(`HISTORY_LATEST_EPISODE ${name} ${JSON.stringify(latest)}`);
               if (
-                latest.date !== "2026-11-19" ||
+                latest.date !== "2026-12-06" ||
                 latest.title !== expectedLatestTitle ||
-                latest.url !== "https://www.youtube.com/watch?v=UEbUNupruYk"
+                latest.url !== "https://www.youtube.com/watch?v=HT9hr2nbPd8"
               ) {
                 throw new Error(`Latest history episode/date/translation is wrong: ${name}`);
               }
