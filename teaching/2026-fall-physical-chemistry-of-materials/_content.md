@@ -53,7 +53,7 @@
 |  | 11/26 | 20강 | 고분자의 응축상 | [슬라이드]({{ page.course_asset_base | append: 'lec20.pdf' | relative_url }}) · [영상](https://www.youtube.com/watch?v=SoLhO_SoTI4) |
 | 14 | 12/1 | 21강 | 단백질 | [슬라이드]({{ page.course_asset_base | append: 'lec21.pdf' | relative_url }}) · [영상](https://www.youtube.com/watch?v=Lt3QE44WDvo) |
 |  | 12/3 |  | <span class="course-row-muted">휴강</span> |  |
-| 15 | 12/8 | 22강 | 시험 안내 및 복습 | 슬라이드 · 영상 |
+| 15 | 12/8 | 22강 | 시험 안내 및 복습 | [슬라이드]({{ page.course_asset_base | append: 'lec22.pdf' | relative_url }}) · [영상](https://www.youtube.com/watch?v=W87lsss4xSQ) |
 |  | 12/10 |  | <span class="course-row-muted">**기말고사**</span> |  |
 | 16 | 12/15 |  | <span class="course-row-muted" aria-hidden="true"></span> |  |
 |  | 12/17 |  | <span class="course-row-muted" aria-hidden="true"></span> |  |
