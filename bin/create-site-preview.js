@@ -537,27 +537,28 @@ async function main() {
 
               const archiveRows = page.locator(".media-history-row");
               const titles = await archiveRows.locator(".media-history-row-title").allTextContents();
-              const expectedEpisodeCount = 8;
+              const expectedEpisodeCount = 9;
               if (
                 (await archiveRows.count()) !== expectedEpisodeCount ||
                 titles.length !== expectedEpisodeCount ||
                 titles.some((title) => (name === "history-ko" ? !/[가-힣]/.test(title) : /[가-힣]/.test(title)))
               ) {
-                throw new Error(`History archive requires ${expectedEpisodeCount} individually translated, one-per-row cards: ${name}`);
+                throw new Error(`History archive requires ${expectedEpisodeCount} individually translated episode cards: ${name}`);
               }
               const latest = await archiveRows.last().evaluate((row) => ({
                 date: row.querySelector("time")?.getAttribute("datetime"),
                 title: row.querySelector(".media-history-row-title")?.textContent.trim(),
                 url: row.querySelector(".media-history-row-title a")?.getAttribute("href"),
               }));
-              const expectedLatestTitle = name === "history-ko"
-                ? "연금술의 시작은 언제 누구 부터 였을까?"
-                : "When and with Whom Did Alchemy Begin?";
+              const expectedLatestTitle =
+                name === "history-ko"
+                  ? "사주와 돌림자에 남은 고대 중국의 우주관, 제자백가는 세상을 어떻게 설명했나?"
+                  : "Ancient Chinese Cosmology in Four Pillars Astrology and Generational Names: How Did the Hundred Schools of Thought Explain the World?";
               console.log(`HISTORY_LATEST_EPISODE ${name} ${JSON.stringify(latest)}`);
               if (
-                latest.date !== "2026-12-06" ||
+                latest.date !== "2026-12-09" ||
                 latest.title !== expectedLatestTitle ||
-                latest.url !== "https://www.youtube.com/watch?v=HT9hr2nbPd8"
+                latest.url !== "https://www.youtube.com/watch?v=i2FWZdchl9M"
               ) {
                 throw new Error(`Latest history episode/date/translation is wrong: ${name}`);
               }
@@ -575,31 +576,48 @@ async function main() {
                       date: position(row.querySelector(".media-history-row-date")),
                       dateText: row.querySelector(".media-history-row-date")?.textContent.trim(),
                     };
-                  }),
+                  })
                 );
-                const stacked = mode === "mobile";
-                const aligned = boxes.length === expectedEpisodeCount && boxes.every((row, i) => {
-                  const ordered = !i || row.row.y > boxes[i - 1].row.bottom - 2;
-                  const withinPage = row.row.width > 0 && row.row.right <= page.viewportSize().width + 1;
-                  const correctLayout = stacked
-                    ? row.date.y >= row.thumbnail.bottom - 2 && row.title.y >= row.date.bottom - 2
-                    : row.date.x >= row.thumbnail.right - 1 && row.title.y >= row.date.bottom - 2;
-                  const sameColumn = Math.abs(row.title.x - row.date.x) <= 2;
-                  const topAligned = stacked || Math.abs(row.date.y - row.thumbnail.y) <= 4;
-                  return (
-                    ordered &&
-                    withinPage &&
-                    correctLayout &&
-                    sameColumn &&
-                    topAligned &&
-                    /^\d{4}-\d{2}-\d{2}$/.test(row.dateText)
-                  );
-                });
-                console.log(`HISTORY_ROW_PROBE ${name} ${mode} ${JSON.stringify({boxes, aligned})}`);
-                if (!aligned) throw new Error(`History rows must show a gray date above the title to the right of the thumbnail: ${name} ${mode}`);
+                const columns = page.viewportSize().width >= 992 ? 2 : 1;
+                const stacked = page.viewportSize().width <= 576;
+                const aligned =
+                  boxes.length === expectedEpisodeCount &&
+                  boxes.every((row, i) => {
+                    const previous = boxes[i - 1];
+                    const ordered =
+                      !i ||
+                      (i % columns
+                        ? Math.abs(row.row.y - previous.row.y) <= 2 && row.row.x > previous.row.right
+                        : row.row.y > previous.row.bottom && Math.abs(row.row.x - boxes[0].row.x) <= 2);
+                    const withinPage = row.row.width > 0 && row.row.right <= page.viewportSize().width + 1;
+                    const equalWidths = Math.abs(row.row.width - boxes[0].row.width) <= 2;
+                    const containsContent = [row.thumbnail, row.date, row.title].every(
+                      (box) => box.x >= row.row.x && box.right <= row.row.right + 1 && box.bottom <= row.row.bottom + 1
+                    );
+                    const correctLayout = stacked
+                      ? row.date.y >= row.thumbnail.bottom - 2 && row.title.y >= row.date.bottom - 2
+                      : row.date.x >= row.thumbnail.right - 1 && row.title.y >= row.date.bottom - 2;
+                    const sameColumn = Math.abs(row.title.x - row.date.x) <= 2;
+                    const topAligned = stacked || Math.abs(row.date.y - row.thumbnail.y) <= 4;
+                    return (
+                      ordered &&
+                      withinPage &&
+                      equalWidths &&
+                      containsContent &&
+                      correctLayout &&
+                      sameColumn &&
+                      topAligned &&
+                      /^\d{4}-\d{2}-\d{2}$/.test(row.dateText)
+                    );
+                  });
+                console.log(`HISTORY_ROW_PROBE ${name} ${mode} ${JSON.stringify({ columns, boxes, aligned })}`);
+                if (!aligned)
+                  throw new Error(`History cards must preserve publication order, readable titles and responsive columns: ${name} ${mode}`);
               };
               await verifyHistoryRows(device);
               if (device === "desktop") {
+                await page.setViewportSize({ width: 1024, height: 900 });
+                await verifyHistoryRows("narrow-desktop");
                 await page.setViewportSize({ width: 800, height: 900 });
                 await verifyHistoryRows("tablet");
                 const height = await page.evaluate(() => document.documentElement.scrollHeight);
