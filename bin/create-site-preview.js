@@ -552,8 +552,8 @@ async function main() {
               }));
               const expectedLatestTitle =
                 name === "history-ko"
-                  ? "사주와 돌림자에 남은 고대 중국의 우주관, 제자백가는 세상을 어떻게 설명했나?"
-                  : "Ancient Chinese Cosmology in Four Pillars Astrology and Generational Names: How Did the Hundred Schools of Thought Explain the World?";
+                  ? "태양(太陽)과 태음(太陰), 해와 달까지 '기'로 설명한 고대 중국"
+                  : "Greater Yang (太陽) and Greater Yin (太陰): Ancient China Explained Even the Sun and Moon Through 'Qi'";
               console.log(`HISTORY_LATEST_EPISODE ${name} ${JSON.stringify(latest)}`);
               if (
                 latest.date !== "2026-12-09" ||

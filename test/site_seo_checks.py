@@ -264,8 +264,8 @@ expected_history_titles = (
      "A Shocking Experiment That Overturned Medical Knowledge 2,000 Years Ago"),
     ("연금술의 시작은 언제 누구 부터 였을까?",
      "When and with Whom Did Alchemy Begin?"),
-    ("사주와 돌림자에 남은 고대 중국의 우주관, 제자백가는 세상을 어떻게 설명했나?",
-     "Ancient Chinese Cosmology in Four Pillars Astrology and Generational Names: How Did the Hundred Schools of Thought Explain the World?"),
+    ("태양(太陽)과 태음(太陰), 해와 달까지 '기'로 설명한 고대 중국",
+     "Greater Yang (太陽) and Greater Yin (太陰): Ancient China Explained Even the Sun and Moon Through 'Qi'"),
 )
 for original_title, translated_title in expected_history_titles:
     fail_unless(original_title in korean_history,
