@@ -148,7 +148,7 @@ fail_unless("border: 1px solid var(--global-divider-color);" in source_css.split
 # Exact visible section/group order matters. A generic history-of-science
 # entry belongs first within the Unrealscience YouTube group, before the
 # existing three-column videos. No latest-episode copy on the landing page.
-history_ids = ("_WNy7BQ0gIw", "a_lwVYd8BP4", "ld0fBMB_IkM", "75FUhl4lr9A", "b-EpfOwah1k", "Yu9xxVJ9mzQ", "UEbUNupruYk", "HT9hr2nbPd8", "i2FWZdchl9M")
+history_ids = ("_WNy7BQ0gIw", "a_lwVYd8BP4", "ld0fBMB_IkM", "75FUhl4lr9A", "b-EpfOwah1k", "Yu9xxVJ9mzQ", "UEbUNupruYk", "HT9hr2nbPd8", "i2FWZdchl9M", "BXV8V1U24uk")
 general_ids = ("tq9BirqS12c", "hPnVfGZk86U", "S0iTk9liUKQ", "AwHJryy_0vo",
                "1g6xOq3Hf2M", "AOaoELveR8s", "M7bTESbZi_U", "eg4plhiTFZU", "NKEJEBm4k10",
                "LrOIUwUxQfU", "4B9ke8WJ2s0", "qB2rp8cV6iw", "Ryubz9AwsHc", "2c0y2yyhF8c")
@@ -266,6 +266,8 @@ expected_history_titles = (
      "When and with Whom Did Alchemy Begin?"),
     ("사주와 돌림자에 남은 고대 중국의 우주관, 제자백가는 세상을 어떻게 설명했나?",
      "Ancient Chinese Cosmology in Four Pillars Astrology and Generational Names: How Did the Hundred Schools of Thought Explain the World?"),
+    ("망원경도 없이 달의 속도 변화까지 알아냈다고?",
+     "They Detected Changes in the Moon's Speed Without a Telescope?"),
 )
 for original_title, translated_title in expected_history_titles:
     fail_unless(original_title in korean_history,
@@ -275,6 +277,7 @@ for original_title, translated_title in expected_history_titles:
     fail_unless(original_title not in english_history,
                 f"English archive still contains untranslated Korean title: {original_title}")
 fail_unless("(부산대 최정모 교수)" not in korean_history and
+            "(최정모 교수)" not in korean_history and
             "(Prof. Jeong-Mo Choi, Pusan National University)" not in english_history,
             "Do not show affiliation credits in history video titles")
 fail_unless(korean_history.count('<article class="media-history-row">') == len(history_ids) and
