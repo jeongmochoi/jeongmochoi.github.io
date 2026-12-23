@@ -537,7 +537,7 @@ async function main() {
 
               const archiveRows = page.locator(".media-history-row");
               const titles = await archiveRows.locator(".media-history-row-title").allTextContents();
-              const expectedEpisodeCount = 9;
+              const expectedEpisodeCount = 10;
               if (
                 (await archiveRows.count()) !== expectedEpisodeCount ||
                 titles.length !== expectedEpisodeCount ||
@@ -552,13 +552,13 @@ async function main() {
               }));
               const expectedLatestTitle =
                 name === "history-ko"
-                  ? "사주와 돌림자에 남은 고대 중국의 우주관, 제자백가는 세상을 어떻게 설명했나?"
-                  : "Ancient Chinese Cosmology in Four Pillars Astrology and Generational Names: How Did the Hundred Schools of Thought Explain the World?";
+                  ? "망원경도 없이 달의 속도 변화까지 알아냈다고?"
+                  : "They Detected Changes in the Moon's Speed Without a Telescope?";
               console.log(`HISTORY_LATEST_EPISODE ${name} ${JSON.stringify(latest)}`);
               if (
-                latest.date !== "2026-12-09" ||
+                latest.date !== "2026-12-23" ||
                 latest.title !== expectedLatestTitle ||
-                latest.url !== "https://www.youtube.com/watch?v=i2FWZdchl9M"
+                latest.url !== "https://www.youtube.com/watch?v=BXV8V1U24uk"
               ) {
                 throw new Error(`Latest history episode/date/translation is wrong: ${name}`);
               }
