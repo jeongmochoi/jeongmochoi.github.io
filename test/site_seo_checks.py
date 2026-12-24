@@ -99,7 +99,6 @@ for entry in general_items:
     match = re.search(r'date: "([0-9]{4}-[0-9]{2}-[0-9]{2})"', entry)
     fail_unless(match is not None, f"Missing YouTube publication date: {item_name}")
     date.fromisoformat(match.group(1))
-fail_unless(len(general_items) == 14, "Unexpected number of general YouTube videos")
 for route in ("/media/", "/ko/media/", "/media/history-of-science/", "/ko/media/history-of-science/"):
     html, _ = parsed(route)
     history_archive = "history-of-science" in route
@@ -152,6 +151,7 @@ history_ids = ("_WNy7BQ0gIw", "a_lwVYd8BP4", "ld0fBMB_IkM", "75FUhl4lr9A", "b-Ep
 general_ids = ("tq9BirqS12c", "hPnVfGZk86U", "S0iTk9liUKQ", "AwHJryy_0vo",
                "1g6xOq3Hf2M", "AOaoELveR8s", "M7bTESbZi_U", "eg4plhiTFZU", "NKEJEBm4k10",
                "LrOIUwUxQfU", "4B9ke8WJ2s0", "qB2rp8cV6iw", "pINkx2I-bHU", "Ryubz9AwsHc", "2c0y2yyhF8c")
+fail_unless(len(general_items) == len(general_ids), "Unexpected number of general YouTube videos")
 for media_route, history_route in (
     ("/media/", "/media/history-of-science/"),
     ("/ko/media/", "/ko/media/history-of-science/"),
