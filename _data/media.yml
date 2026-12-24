@@ -248,6 +248,17 @@ youtube_groups:
         youtube_id: "qB2rp8cV6iw"
         url: "https://www.youtube.com/watch?v=qB2rp8cV6iw"
 
+  - id: knn-speech-hyeyumdal
+    title_ko: "캐내네 스피치 · 혜윰달, 생각을 비추다"
+    title_en: "KNN Speech · Hyeyumdal: Illuminating Thought"
+    items:
+      - id: hyeyumdal-cleaning-products
+        date: "2026-12-23"
+        title_ko: "화학자가 경고하는 절대 같이 쓰면 안되는 청소세제?!"
+        title_en: "A Chemist Warns: Which Cleaning Products Should You Never Mix?!"
+        youtube_id: "pINkx2I-bHU"
+        url: "https://www.youtube.com/watch?v=pINkx2I-bHU"
+
   - id: zero-energy-bar
     title_ko: "제로에너지바"
     title_en: "Zero Energy Bar"
